@@ -1,0 +1,17 @@
+{
+  "name": "express-routing-checkpoint",
+  "version": "1.0.0",
+  "description": "An Express site (Home / Our Services / Contact Us) gated by a custom working-hours middleware — Monday to Friday, 9:00 to 17:00.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test \"test/**/*.test.js\""
+  },
+  "keywords": ["express", "middleware", "ejs", "routing"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^6.0.1",
+    "express": "^5.2.1"
+  }
+}

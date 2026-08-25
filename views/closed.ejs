@@ -1,0 +1,12 @@
+<%- include('partials/header', { title }) %>
+  <section class="closed-notice">
+    <p class="eyebrow">Currently closed</p>
+    <h1>We're closed right now</h1>
+    <p class="lead">
+      This site is only available Monday&ndash;Friday, <%= openHour %>:00&ndash;<%= closeHour %>:00
+      (<%= timeZone %>).
+    </p>
+    <p class="current-time">Right now it's <strong><%= weekday %></strong> at <strong><%= hour %>:00</strong>.</p>
+    <a class="cta" href="/">Try again during business hours</a>
+  </section>
+<%- include('partials/footer') %>
